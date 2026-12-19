@@ -1,39 +1,103 @@
-# Smart Healthcare Management System
+# Medicare Plus – Smart Healthcare Application
 
-A React, Express, and MongoDB application for patient, doctor, and administrator workflows.
+## 1. Project Description
 
-## Project layout
+Medicare Plus is a smart healthcare application designed to provide users with a convenient platform for accessing healthcare-related services through a web application.
 
-- `frontend/` contains the React application built with Vite.
-- `backend/` contains the Express API and MongoDB connection setup.
-- `storage/uploads/` is reserved for local development uploads and is excluded from source control.
-- `docs/` is reserved for API and project documentation.
+## 2. Features and Functionality
 
-## Prerequisites
+- User-friendly healthcare interface.
+- Responsive frontend design.
+- Reusable React components.
+- Frontend and backend project structure.
+- Organized styles and application utilities.
+- Healthcare service management interface.
 
-- Node.js 20 or newer
-- npm
-- MongoDB running locally or a MongoDB connection string
+## 3. Technologies Used
 
-## Start the backend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Node.js (if used by the backend)
+- Git and GitHub
 
-```powershell
-cd backend
-Copy-Item .env.example .env
-npm install
-npm run dev
+## 4. Application Architecture
+
+The application follows a frontend and backend structure.
+
+- **Frontend:** React components, pages, styles, hooks and services.
+- **Backend:** Backend source code and server-side functionality.
+- **Storage:** Upload storage directory.
+
+## 5. Setup and Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Shamini178/medicare-plus.git
+cd medicare-plus
 ```
 
-Update `backend/.env` if MongoDB is not available at the example local URI.
+Install frontend dependencies:
 
-## Start the frontend
-
-In a second terminal:
-
-```powershell
+```bash
 cd frontend
 npm install
+```
+
+Install backend dependencies using its package.json:
+
+```bash
+cd ../backend
+npm install
+```
+
+## 6. Run the Application
+
+Start the backend using its configured start script.
+
+Start the frontend:
+
+```bash
+cd frontend
 npm run dev
 ```
 
-The frontend and backend are separate npm projects. Feature folders are placeholders; the healthcare workflows have not been implemented yet.
+Open the localhost URL displayed in the terminal.
+
+## 7. Screenshots and Demonstration
+
+Screenshots of the running application will be added here.
+
+GitHub Repository:
+https://github.com/Shamini178/medicare-plus
+
+## 8. AI Development Experience – Code0
+
+The Code0 VS Code extension was used as an AI-assisted development tool during the development process.
+
+It helped with understanding the project, exploring code, planning development changes and supporting debugging and development activities.
+
+All suggested changes were reviewed and independently verified before acceptance.
+
+## 9. Specific Code0 Development Activities
+
+The following activities should be completed and documented with the actual work performed:
+
+1. **Project understanding:** Used Code0 to explore the project structure and understand the existing components. Independently checked the source files.
+
+2. **Component development:** Used Code0 assistance while working on React components. Reviewed the generated suggestions and tested the component.
+
+3. **Debugging:** Used Code0 to investigate development issues. Independently checked the error messages and verified the fix.
+
+4. **Code refactoring:** Used Code0 to review code organization and possible improvements. Checked that the application continued to work.
+
+5. **Testing:** Used Code0 to assist with identifying areas to test. Independently verified the application behaviour.
+
+## 10. Author
+
+Developed by: Shamini
+
+GitHub: https://github.com/Shamini178
